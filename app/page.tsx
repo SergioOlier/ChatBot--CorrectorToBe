@@ -146,7 +146,7 @@ export default function HomePage() {
                 <div className="space-y-4">
                   <div className="p-4 bg-destructive/10 rounded-lg border-l-4 border-destructive">
                     <p className="text-sm font-medium text-destructive mb-1">❌ Incorrecto:</p>
-                    <p className="text-foreground">"i am student"</p>
+                    <p className="text-foreground">"i are a student"</p>
                   </div>
                   <div className="p-4 bg-primary/10 rounded-lg border-l-4 border-primary">
                     <p className="text-sm font-medium text-primary mb-1">✅ Correcto:</p>
