@@ -36,7 +36,10 @@ export default function CessyChat() {
   }
 
   useEffect(() => {
-    scrollToBottom()
+    // <CHANGE> Only scroll to bottom after initial load, not on first render
+    if (messages.length > 1) {
+      scrollToBottom()
+    }
   }, [messages])
 
   const handleMessage = (text: string) => {
@@ -576,11 +579,10 @@ export default function CessyChat() {
               </div>
             )}
             <div
-              className={`max-w-[80%] rounded-lg p-3 ${
-                message.role === "user"
+              className={`max-w-[80%] rounded-lg p-3 ${message.role === "user"
                   ? "bg-primary text-primary-foreground ml-auto"
                   : "bg-muted text-muted-foreground"
-              }`}
+                }`}
             >
               <p className="whitespace-pre-wrap text-sm leading-relaxed">{message.content}</p>
               {message.menu && (
